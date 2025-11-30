@@ -1,0 +1,38 @@
+\documentclass[a4paper]{article}
+\usepackage{config}
+
+\begin{document}
+
+%%%%%%%%
+% Title
+%%%%%%%%
+\include{title}
+
+%%%%%%%%
+% Header and footer
+%%%%%%%%
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{Name \includegraphics[width=0.5cm]{images/logo.png}}
+\lhead{Title}
+\rfoot{Page \thepage}
+
+%index
+\tableofcontents
+\clearpage
+
+%\input{FILE}
+%\clearpage
+
+
+%\clearpage
+\section{References}
+\renewcommand\refname{}
+\bibliographystyle{plain} % We choose the "plain" reference style
+\bibliography{references} % Entries are in the referencies.bib file
+%\nocite{*}
+    % Add all references, even though they are not cited
+\clearpage
+\end{document}
+
+\end{document}
