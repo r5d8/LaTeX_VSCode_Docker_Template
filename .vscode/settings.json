@@ -1,5 +1,6 @@
 {
     "latex-workshop.docker.enabled": true,
     "latex-workshop.docker.image.latex": "ghcr.io/xu-cheng/texlive-full:20251002",
+    "latex-workshop.docker.path": "./docker_wrapper_tex",
     "latex-workshop.latex.outDir": "%DIR%out",
 }
