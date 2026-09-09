@@ -2,11 +2,11 @@
 
 ## Steps for installation
 1. Install WSL (open the power-shell and type `wsl --install`)
-1. Install Docker Desktop (or just Docker if you are already familiar with it) and set it up. Follow their instructions.
-2. Install VSCode
-3. Inside VSCode, go to Extensions (Ctrl+Shift+X) and install the [Docker](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker) one.
-4. Install also the [LaTeX Workshop](https://marketplace.visualstudio.com/items?itemName=James-Yu.latex-workshop) extension.
-
+2. Install Docker Desktop (or just Docker if you are already familiar with it) and set it up. Follow their instructions.
+3. Install VSCode
+4. Inside VSCode, go to Extensions (Ctrl+Shift+X) and install the [Docker](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker) one.
+5. Install also the [LaTeX Workshop](https://marketplace.visualstudio.com/items?itemName=James-Yu.latex-workshop) extension.
+6. [OPTIONAL] Install the [Easy Snippet](https://marketplace.visualstudio.com/items?itemName=inu1255.easy-snippet) extension.
 Once these steps are completed, you can now proceed to the usage steps.
 
 **NOTE 1**: First time that you try to compile a pdf will take a while, as it will automagically download the docker container with the LaTeX compiler in it and many packages. Note that the container will use around 8GB of space. 
