@@ -13,6 +13,17 @@ Once these steps are completed, you can now proceed to the usage steps.
 
 **NOTE 2**: The automatic download of the container does not show any progress bar, so if you prefer, you can also download it manually by typing in the terminal the following comand: `docker pull ghcr.io/xu-cheng/texlive-full:20251002`
 
+### [OPTIONAL] Configuring the snippets
+Some snippets I use that let me add pre-made blocks, like images or todo mesages.
+
+In the snippet manager, add first the latex language.
+
+Then, you can add the following snippets:
+1. latfig
+```latex
+
+```
+
 ## How to use
 1. Create a new repository using this one as a template. (If instead you don't want it as a root folder, you can instead just download the git and add it to your project where you want. Make sure that the `.gitignore` file and `.vscode` folder are included.)
 2. Edit the files as you want to create your LaTeX document. (If you don't know what you should or should not edit, you can find more information about how to use LaTeX online.)
