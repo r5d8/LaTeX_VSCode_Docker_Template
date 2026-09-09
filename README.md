@@ -35,7 +35,7 @@ Then, you can add the following snippets:
 2. tbf
 ```latex 
 % @prefix tbf
-% @description 
+% @description Make the text bold
 
 \textbf{${1:text}}
 ```
@@ -43,10 +43,12 @@ Then, you can add the following snippets:
 3. todo
 ```latex 
 % @prefix todo
-% @description 
+% @description set a todo comment
 
 \todo[${2:inline, }color = ${3:orange}]{${1:task}}
 ```
+
+**Usage:** Inside the .tex file, type the command you have set as prefix, and then press tab. The block will appear. You can edit the fields that are expressed as ${nº:txt}, and move through them pressing tab. 
 
 ## How to use
 1. Create a new repository using this one as a template. (If instead you don't want it as a root folder, you can instead just download the git and add it to your project where you want. Make sure that the `.gitignore` file and `.vscode` folder are included.)
