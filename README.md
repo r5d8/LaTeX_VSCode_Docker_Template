@@ -21,7 +21,31 @@ In the snippet manager, add first the latex language.
 Then, you can add the following snippets:
 1. latfig
 ```latex
+% @prefix latfig
+% @description Figure environment for LaTeX including image, caption, and label.
 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\textwidth]{./images/${1:image}}
+    \caption[${3:short_caption}]{${2:caption}}
+    \label{fig:${4:label}}
+\end{figure}
+```
+
+2. tbf
+```latex 
+% @prefix tbf
+% @description 
+
+\textbf{${1:text}}
+```
+
+3. todo
+```latex 
+% @prefix todo
+% @description 
+
+\todo[${2:inline, }color = ${3:orange}]{${1:task}}
 ```
 
 ## How to use
