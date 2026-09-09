@@ -1,6 +1,7 @@
 # Latex environment template for Widnows
 
 ## Steps for installation
+1. Install WSL (open the power-shell and type `wsl --install`)
 1. Install Docker Desktop (or just Docker if you are already familiar with it) and set it up. Follow their instructions.
 2. Install VSCode
 3. Inside VSCode, go to Extensions (Ctrl+Shift+X) and install the [Docker](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker) one.
